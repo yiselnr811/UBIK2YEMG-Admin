@@ -1,0 +1,3 @@
+-keep interface com.yemg.ubik2admin.core.network.UbikApi { *; }
+-keep,allowobfuscation,allowshrinking class retrofit2.Response
+-keep,allowobfuscation,allowshrinking class kotlin.coroutines.Continuation
