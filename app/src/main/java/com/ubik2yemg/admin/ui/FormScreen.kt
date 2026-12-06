@@ -7,6 +7,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.ubik2yemg.admin.data.Producto
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun FormScreen(vm: ProductoViewModel) {
     var nombre by remember { mutableStateOf("") }
