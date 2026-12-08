@@ -2,7 +2,7 @@ package com.yemg.ubik2admin.core.network
 
 /**
  * ⚠ CONTRATO NO VERIFICADO.
- * No fue posible leer app/api/** del backend (GitHub bloquea el acceso automatizado).
+ * No fue posible leer app/api endpoints del backend (GitHub bloquea el acceso automatizado).
  * Estas rutas y nombres de campo son PROVISIONALES: confirmarlos contra el backend real
  * y corregirlos únicamente en este archivo. El resto de la app no conoce URLs.
  */
