@@ -11,6 +11,6 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val c = (application as UbikApp).container
-        setContent { AppRoot(c) }
+        setContent { androidx.compose.material3.MaterialTheme { com.yemg.ubik2admin.local.CatalogAdminScreen() } }
     }
 }
